@@ -7,8 +7,16 @@
   "files": [
     "main.ts",
     "assets.json",
-    "images.g.jres"
+    "images.g.jres",
+    "images.g.ts"
   ],
   "assetPack": true,
-  "preferredEditor": "tsprj"
+  "preferredEditor": "tsprj",
+  "targetVersions": {
+    "target": "4.1.32",
+    "targetId": "arcade"
+  },
+  "supportedTargets": [
+    "arcade"
+  ]
 }
