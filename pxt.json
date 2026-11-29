@@ -1,0 +1,14 @@
+{
+  "name": "atlantic_trade_route_assets",
+  "description": "Original pixel-art assets for the Atlantic Trade Route AP World History game.",
+  "dependencies": {
+    "device": "*"
+  },
+  "files": [
+    "main.ts",
+    "assets.json",
+    "images.g.jres"
+  ],
+  "assetPack": true,
+  "preferredEditor": "tsprj"
+}

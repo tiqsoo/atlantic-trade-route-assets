@@ -1,2 +1,5 @@
-# atlantic-trade-route-assets
-MakeCode Arcade asset pack for the Atlantic Trade Route AP World History game
+# Atlantic Trade Route Assets
+
+A MakeCode Arcade asset pack containing the original images extracted from the game source.
+
+Images retain their original pixel dimensions and palette indices.
