@@ -1,0 +1,26 @@
+{
+    "basename": "images.g",
+    "blockIdentity": "image.__imagePicker",
+    "creator": "image.ofBuffer",
+    "star": {
+        "namespace": "images.atlantic_trade_route_assets",
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64"
+    },
+    "standaloneSprites": [
+        "ship",
+        "pirateShip",
+        "unionJackPort",
+        "cargo",
+        "fort",
+        "fortVariant2",
+        "colony",
+        "palmTree",
+        "storehouse",
+        "marketStall",
+        "cratesAndBarrel",
+        "trader",
+        "sailor",
+        "dock"
+    ]
+}
