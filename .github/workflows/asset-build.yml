@@ -1,0 +1,26 @@
+name: MakeCode asset extension build
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install MakeCode CLI and Arcade target
+        run: |
+          npm install -g pxt
+          pxt target arcade
+      - name: Regenerate sprite resources
+        run: pxt buildsprites sprites
+      - name: Check generated resources are current
+        run: git diff --exit-code -- images.g.jres images.g.ts
+      - name: Compile asset extension
+        run: pxt build --cloud
