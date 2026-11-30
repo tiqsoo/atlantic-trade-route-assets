@@ -10,7 +10,6 @@
         "images.g.jres",
         "images.g.ts"
     ],
-    "assetPack": true,
     "preferredEditor": "tsprj",
     "targetVersions": {
         "target": "4.1.32",
