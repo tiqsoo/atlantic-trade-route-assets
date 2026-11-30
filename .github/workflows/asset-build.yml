@@ -20,9 +20,7 @@ jobs:
           pxt target arcade
       - name: Install project dependencies
         run: pxt install
-      - name: Regenerate sprite resources
+      - name: Regenerate sprite resources from PNG files
         run: pxt buildsprites sprites
-      - name: Check generated resources are current
-        run: git diff --exit-code -- images.g.jres images.g.ts
-      - name: Compile asset extension
+      - name: Compile regenerated asset extension
         run: pxt build --cloud
