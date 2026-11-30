@@ -18,6 +18,8 @@ jobs:
         run: |
           npm install -g pxt
           pxt target arcade
+      - name: Install project dependencies
+        run: pxt install
       - name: Regenerate sprite resources
         run: pxt buildsprites sprites
       - name: Check generated resources are current
