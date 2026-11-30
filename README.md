@@ -1,8 +1,8 @@
 # Atlantic Trade Route Assets
 
-A MakeCode Arcade asset pack containing the original pixel-art images extracted from the Atlantic Trade Route game. The PNG source files preserve the sprites as they are drawn in `main.ts` in the original game repository.
+A MakeCode Arcade extension containing the original pixel-art sprites used by the Atlantic Trade Route game. The `sprites/` folder holds the original-size PNG files and `meta.json` configuration; `images.g.ts` and `images.g.jres` are the generated MakeCode resources.
 
-## Included images
+## Included sprites
 
 - `ship` and `pirateShip`
 - `sailor` and `trader`
@@ -16,14 +16,22 @@ A MakeCode Arcade asset pack containing the original pixel-art images extracted 
 - `marketStall`
 - `cratesAndBarrel`
 
-## Regenerate the MakeCode resources
+## Use in a MakeCode Arcade project
 
-The `sprites/` directory contains the original-size RGBA PNGs and the `meta.json` configuration used by PXT. From the package root, run:
+Add this repository as a dependency. The sprites are available under the `images.atlantic_trade_route_assets` namespace, for example:
+
+```ts
+let ship = sprites.create(images.atlantic_trade_route_assets.ship, SpriteKind.Player)
+```
+
+## Regenerate the image resources
+
+From the package root, run:
 
 ```sh
 pxt buildsprites sprites
 ```
 
-This regenerates `images.g.jres` and `images.g.ts`. Both generated files are registered in `pxt.json`. The project palette is the standard 16-color MakeCode Arcade palette, and the JRes namespace is `images.atlantic_trade_route_assets` so the fixed instances are available in the image picker.
+This regenerates `images.g.jres` and `images.g.ts` from the PNG sources and `sprites/meta.json`. Keep both generated files in sync with the source images.
 
-The project is marked as an asset pack; it contains no game logic.
+This repository is a regular MakeCode Arcade extension containing image resources only; the game logic remains in the game repository.
